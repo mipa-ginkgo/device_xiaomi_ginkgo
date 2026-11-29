@@ -1,0 +1,29 @@
+android_app_import {
+    name: "AntiDevVerifier",
+    owner: "arrow-ginkgo",
+    apk: "AntiDevVerifier.apk",
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+android_app_import {
+    name: "AntiKeyVerifier",
+    owner: "arrow-ginkgo",
+    apk: "AntiKeyVerifier.apk",
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+android_app_import {
+    name: "AntiSafetycore",
+    owner: "arrow-ginkgo",
+    apk: "AntiSafetycore.apk",
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
