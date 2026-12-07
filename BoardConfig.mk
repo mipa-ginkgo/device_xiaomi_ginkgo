@@ -74,7 +74,7 @@ TARGET_NO_BOOTLOADER := true
 TARGET_NEEDS_RAW10_BUFFER_FIX := true
 TARGET_USES_QTI_CAMERA_DEVICE := true
 TARGET_USES_MIUI_CAMERA := true
--include vendor/xiaomi/miuicamera/products/board.mk
+-include vendor/xiaomi/miuicamera/BoardConfig.mk
 
 # Display
 TARGET_SCREEN_DENSITY := 440
