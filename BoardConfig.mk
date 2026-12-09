@@ -212,7 +212,7 @@ WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 WPA_SUPPLICANT_VERSION := VER_0_8_X
 
 # Dolby
-include vendor/lunaris/dolby/BoardConfigDolby.mk
+TARGET_USE_DOLBY := true
 
 # Inherit from the proprietary version
 -include vendor/xiaomi/ginkgo/BoardConfigVendor.mk
